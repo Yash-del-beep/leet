@@ -72,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0197-rising-temperature](https://github.com/Yash-del-beep/leet/tree/master/0197-rising-temperature) |
 | [0586-customer-placing-the-largest-number-of-orders](https://github.com/Yash-del-beep/leet/tree/master/0586-customer-placing-the-largest-number-of-orders) |
 | [0596-classes-with-at-least-5-students](https://github.com/Yash-del-beep/leet/tree/master/0596-classes-with-at-least-5-students) |
+| [1280-students-and-examinations](https://github.com/Yash-del-beep/leet/tree/master/1280-students-and-examinations) |
 ## Breadth-First Search
 |  |
 | ------- |
