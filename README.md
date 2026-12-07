@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0087-scramble-string](https://github.com/Yash-del-beep/leet/tree/master/0087-scramble-string) |
 | [0115-distinct-subsequences](https://github.com/Yash-del-beep/leet/tree/master/0115-distinct-subsequences) |
 | [0514-freedom-trail](https://github.com/Yash-del-beep/leet/tree/master/0514-freedom-trail) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Yash-del-beep/leet/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Array
 |  |
 | ------- |
@@ -86,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0115-distinct-subsequences](https://github.com/Yash-del-beep/leet/tree/master/0115-distinct-subsequences) |
 | [0174-dungeon-game](https://github.com/Yash-del-beep/leet/tree/master/0174-dungeon-game) |
 | [0514-freedom-trail](https://github.com/Yash-del-beep/leet/tree/master/0514-freedom-trail) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Yash-del-beep/leet/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Matrix
 |  |
 | ------- |
@@ -134,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1029-two-city-scheduling](https://github.com/Yash-del-beep/leet/tree/master/1029-two-city-scheduling) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Yash-del-beep/leet/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Hungarian Algorithm
 |  |
 | ------- |
