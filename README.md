@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0174-dungeon-game](https://github.com/Yash-del-beep/leet/tree/master/0174-dungeon-game) |
 | [0238-product-of-array-except-self](https://github.com/Yash-del-beep/leet/tree/master/0238-product-of-array-except-self) |
 | [1029-two-city-scheduling](https://github.com/Yash-del-beep/leet/tree/master/1029-two-city-scheduling) |
+| [1755-closest-subsequence-sum](https://github.com/Yash-del-beep/leet/tree/master/1755-closest-subsequence-sum) |
 ## Backtracking
 |  |
 | ------- |
@@ -65,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0078-subsets](https://github.com/Yash-del-beep/leet/tree/master/0078-subsets) |
 | [0190-reverse-bits](https://github.com/Yash-del-beep/leet/tree/master/0190-reverse-bits) |
+| [1755-closest-subsequence-sum](https://github.com/Yash-del-beep/leet/tree/master/1755-closest-subsequence-sum) |
 ## Database
 |  |
 | ------- |
@@ -87,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0115-distinct-subsequences](https://github.com/Yash-del-beep/leet/tree/master/0115-distinct-subsequences) |
 | [0174-dungeon-game](https://github.com/Yash-del-beep/leet/tree/master/0174-dungeon-game) |
 | [0514-freedom-trail](https://github.com/Yash-del-beep/leet/tree/master/0514-freedom-trail) |
+| [1755-closest-subsequence-sum](https://github.com/Yash-del-beep/leet/tree/master/1755-closest-subsequence-sum) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Yash-del-beep/leet/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Matrix
 |  |
@@ -102,11 +105,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/Yash-del-beep/leet/tree/master/0088-merge-sorted-array) |
+| [1755-closest-subsequence-sum](https://github.com/Yash-del-beep/leet/tree/master/1755-closest-subsequence-sum) |
 ## Sorting
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/Yash-del-beep/leet/tree/master/0088-merge-sorted-array) |
 | [1029-two-city-scheduling](https://github.com/Yash-del-beep/leet/tree/master/1029-two-city-scheduling) |
+| [1755-closest-subsequence-sum](https://github.com/Yash-del-beep/leet/tree/master/1755-closest-subsequence-sum) |
 ## Memoization
 |  |
 | ------- |
@@ -149,4 +154,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/Yash-del-beep/leet/tree/master/0238-product-of-array-except-self) |
+## Meet in the Middle
+|  |
+| ------- |
+| [1755-closest-subsequence-sum](https://github.com/Yash-del-beep/leet/tree/master/1755-closest-subsequence-sum) |
+## Bitmask
+|  |
+| ------- |
+| [1755-closest-subsequence-sum](https://github.com/Yash-del-beep/leet/tree/master/1755-closest-subsequence-sum) |
 <!---LeetCode Topics End-->
