@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/Yash-del-beep/leet/tree/master/0013-roman-to-integer) |
+| [0451-sort-characters-by-frequency](https://github.com/Yash-del-beep/leet/tree/master/0451-sort-characters-by-frequency) |
 ## Math
 |  |
 | ------- |
@@ -43,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0038-count-and-say](https://github.com/Yash-del-beep/leet/tree/master/0038-count-and-say) |
 | [0087-scramble-string](https://github.com/Yash-del-beep/leet/tree/master/0087-scramble-string) |
 | [0115-distinct-subsequences](https://github.com/Yash-del-beep/leet/tree/master/0115-distinct-subsequences) |
+| [0451-sort-characters-by-frequency](https://github.com/Yash-del-beep/leet/tree/master/0451-sort-characters-by-frequency) |
 | [0514-freedom-trail](https://github.com/Yash-del-beep/leet/tree/master/0514-freedom-trail) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Yash-del-beep/leet/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Array
@@ -115,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/Yash-del-beep/leet/tree/master/0088-merge-sorted-array) |
+| [0451-sort-characters-by-frequency](https://github.com/Yash-del-beep/leet/tree/master/0451-sort-characters-by-frequency) |
 | [1029-two-city-scheduling](https://github.com/Yash-del-beep/leet/tree/master/1029-two-city-scheduling) |
 | [1755-closest-subsequence-sum](https://github.com/Yash-del-beep/leet/tree/master/1755-closest-subsequence-sum) |
 ## Memoization
@@ -167,4 +170,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1755-closest-subsequence-sum](https://github.com/Yash-del-beep/leet/tree/master/1755-closest-subsequence-sum) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0451-sort-characters-by-frequency](https://github.com/Yash-del-beep/leet/tree/master/0451-sort-characters-by-frequency) |
+## Bucket Sort
+|  |
+| ------- |
+| [0451-sort-characters-by-frequency](https://github.com/Yash-del-beep/leet/tree/master/0451-sort-characters-by-frequency) |
+## Counting
+|  |
+| ------- |
+| [0451-sort-characters-by-frequency](https://github.com/Yash-del-beep/leet/tree/master/0451-sort-characters-by-frequency) |
 <!---LeetCode Topics End-->
