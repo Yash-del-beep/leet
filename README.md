@@ -59,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0238-product-of-array-except-self](https://github.com/Yash-del-beep/leet/tree/master/0238-product-of-array-except-self) |
 | [1029-two-city-scheduling](https://github.com/Yash-del-beep/leet/tree/master/1029-two-city-scheduling) |
 | [1755-closest-subsequence-sum](https://github.com/Yash-del-beep/leet/tree/master/1755-closest-subsequence-sum) |
+| [1834-single-threaded-cpu](https://github.com/Yash-del-beep/leet/tree/master/1834-single-threaded-cpu) |
 | [1962-remove-stones-to-minimize-the-total](https://github.com/Yash-del-beep/leet/tree/master/1962-remove-stones-to-minimize-the-total) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Yash-del-beep/leet/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Yash-del-beep/leet/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
@@ -121,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0451-sort-characters-by-frequency](https://github.com/Yash-del-beep/leet/tree/master/0451-sort-characters-by-frequency) |
 | [1029-two-city-scheduling](https://github.com/Yash-del-beep/leet/tree/master/1029-two-city-scheduling) |
 | [1755-closest-subsequence-sum](https://github.com/Yash-del-beep/leet/tree/master/1755-closest-subsequence-sum) |
+| [1834-single-threaded-cpu](https://github.com/Yash-del-beep/leet/tree/master/1834-single-threaded-cpu) |
 ## Memoization
 |  |
 | ------- |
@@ -176,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0451-sort-characters-by-frequency](https://github.com/Yash-del-beep/leet/tree/master/0451-sort-characters-by-frequency) |
+| [1834-single-threaded-cpu](https://github.com/Yash-del-beep/leet/tree/master/1834-single-threaded-cpu) |
 | [1962-remove-stones-to-minimize-the-total](https://github.com/Yash-del-beep/leet/tree/master/1962-remove-stones-to-minimize-the-total) |
 ## Bucket Sort
 |  |
