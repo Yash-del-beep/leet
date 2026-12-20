@@ -67,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1834-single-threaded-cpu](https://github.com/Yash-del-beep/leet/tree/master/1834-single-threaded-cpu) |
 | [1962-remove-stones-to-minimize-the-total](https://github.com/Yash-del-beep/leet/tree/master/1962-remove-stones-to-minimize-the-total) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Yash-del-beep/leet/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [3036-number-of-subarrays-that-match-a-pattern-ii](https://github.com/Yash-del-beep/leet/tree/master/3036-number-of-subarrays-that-match-a-pattern-ii) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Yash-del-beep/leet/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Backtracking
 |  |
@@ -216,4 +217,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/Yash-del-beep/leet/tree/master/0347-top-k-frequent-elements) |
+## Rolling Hash
+|  |
+| ------- |
+| [3036-number-of-subarrays-that-match-a-pattern-ii](https://github.com/Yash-del-beep/leet/tree/master/3036-number-of-subarrays-that-match-a-pattern-ii) |
+## String Matching
+|  |
+| ------- |
+| [3036-number-of-subarrays-that-match-a-pattern-ii](https://github.com/Yash-del-beep/leet/tree/master/3036-number-of-subarrays-that-match-a-pattern-ii) |
+## Hash Function
+|  |
+| ------- |
+| [3036-number-of-subarrays-that-match-a-pattern-ii](https://github.com/Yash-del-beep/leet/tree/master/3036-number-of-subarrays-that-match-a-pattern-ii) |
 <!---LeetCode Topics End-->
