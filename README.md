@@ -67,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1834-single-threaded-cpu](https://github.com/Yash-del-beep/leet/tree/master/1834-single-threaded-cpu) |
 | [1962-remove-stones-to-minimize-the-total](https://github.com/Yash-del-beep/leet/tree/master/1962-remove-stones-to-minimize-the-total) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Yash-del-beep/leet/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [3034-number-of-subarrays-that-match-a-pattern-i](https://github.com/Yash-del-beep/leet/tree/master/3034-number-of-subarrays-that-match-a-pattern-i) |
 | [3036-number-of-subarrays-that-match-a-pattern-ii](https://github.com/Yash-del-beep/leet/tree/master/3036-number-of-subarrays-that-match-a-pattern-ii) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Yash-del-beep/leet/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Backtracking
@@ -220,13 +221,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Rolling Hash
 |  |
 | ------- |
+| [3034-number-of-subarrays-that-match-a-pattern-i](https://github.com/Yash-del-beep/leet/tree/master/3034-number-of-subarrays-that-match-a-pattern-i) |
 | [3036-number-of-subarrays-that-match-a-pattern-ii](https://github.com/Yash-del-beep/leet/tree/master/3036-number-of-subarrays-that-match-a-pattern-ii) |
 ## String Matching
 |  |
 | ------- |
+| [3034-number-of-subarrays-that-match-a-pattern-i](https://github.com/Yash-del-beep/leet/tree/master/3034-number-of-subarrays-that-match-a-pattern-i) |
 | [3036-number-of-subarrays-that-match-a-pattern-ii](https://github.com/Yash-del-beep/leet/tree/master/3036-number-of-subarrays-that-match-a-pattern-ii) |
 ## Hash Function
 |  |
 | ------- |
+| [3034-number-of-subarrays-that-match-a-pattern-i](https://github.com/Yash-del-beep/leet/tree/master/3034-number-of-subarrays-that-match-a-pattern-i) |
 | [3036-number-of-subarrays-that-match-a-pattern-ii](https://github.com/Yash-del-beep/leet/tree/master/3036-number-of-subarrays-that-match-a-pattern-ii) |
 <!---LeetCode Topics End-->
