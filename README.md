@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/Yash-del-beep/leet/tree/master/0013-roman-to-integer) |
 | [0347-top-k-frequent-elements](https://github.com/Yash-del-beep/leet/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/Yash-del-beep/leet/tree/master/0451-sort-characters-by-frequency) |
+| [0767-reorganize-string](https://github.com/Yash-del-beep/leet/tree/master/0767-reorganize-string) |
 | [2262-total-appeal-of-a-string](https://github.com/Yash-del-beep/leet/tree/master/2262-total-appeal-of-a-string) |
 ## Math
 |  |
@@ -51,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0115-distinct-subsequences](https://github.com/Yash-del-beep/leet/tree/master/0115-distinct-subsequences) |
 | [0451-sort-characters-by-frequency](https://github.com/Yash-del-beep/leet/tree/master/0451-sort-characters-by-frequency) |
 | [0514-freedom-trail](https://github.com/Yash-del-beep/leet/tree/master/0514-freedom-trail) |
+| [0767-reorganize-string](https://github.com/Yash-del-beep/leet/tree/master/0767-reorganize-string) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Yash-del-beep/leet/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Yash-del-beep/leet/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2262-total-appeal-of-a-string](https://github.com/Yash-del-beep/leet/tree/master/2262-total-appeal-of-a-string) |
@@ -140,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/Yash-del-beep/leet/tree/master/0088-merge-sorted-array) |
 | [0347-top-k-frequent-elements](https://github.com/Yash-del-beep/leet/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/Yash-del-beep/leet/tree/master/0451-sort-characters-by-frequency) |
+| [0767-reorganize-string](https://github.com/Yash-del-beep/leet/tree/master/0767-reorganize-string) |
 | [1029-two-city-scheduling](https://github.com/Yash-del-beep/leet/tree/master/1029-two-city-scheduling) |
 | [1755-closest-subsequence-sum](https://github.com/Yash-del-beep/leet/tree/master/1755-closest-subsequence-sum) |
 | [1834-single-threaded-cpu](https://github.com/Yash-del-beep/leet/tree/master/1834-single-threaded-cpu) |
@@ -173,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0767-reorganize-string](https://github.com/Yash-del-beep/leet/tree/master/0767-reorganize-string) |
 | [1029-two-city-scheduling](https://github.com/Yash-del-beep/leet/tree/master/1029-two-city-scheduling) |
 | [1962-remove-stones-to-minimize-the-total](https://github.com/Yash-del-beep/leet/tree/master/1962-remove-stones-to-minimize-the-total) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Yash-del-beep/leet/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
@@ -203,6 +207,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/Yash-del-beep/leet/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/Yash-del-beep/leet/tree/master/0451-sort-characters-by-frequency) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/Yash-del-beep/leet/tree/master/0703-kth-largest-element-in-a-stream) |
+| [0767-reorganize-string](https://github.com/Yash-del-beep/leet/tree/master/0767-reorganize-string) |
 | [1046-last-stone-weight](https://github.com/Yash-del-beep/leet/tree/master/1046-last-stone-weight) |
 | [1834-single-threaded-cpu](https://github.com/Yash-del-beep/leet/tree/master/1834-single-threaded-cpu) |
 | [1962-remove-stones-to-minimize-the-total](https://github.com/Yash-del-beep/leet/tree/master/1962-remove-stones-to-minimize-the-total) |
@@ -218,6 +223,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/Yash-del-beep/leet/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/Yash-del-beep/leet/tree/master/0451-sort-characters-by-frequency) |
+| [0767-reorganize-string](https://github.com/Yash-del-beep/leet/tree/master/0767-reorganize-string) |
 ## Design
 |  |
 | ------- |
