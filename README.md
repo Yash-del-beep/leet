@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/Yash-del-beep/leet/tree/master/0070-climbing-stairs) |
 | [2999-count-the-number-of-powerful-integers](https://github.com/Yash-del-beep/leet/tree/master/2999-count-the-number-of-powerful-integers) |
 | [3360-stone-removal-game](https://github.com/Yash-del-beep/leet/tree/master/3360-stone-removal-game) |
+| [3894-traffic-signal-color](https://github.com/Yash-del-beep/leet/tree/master/3894-traffic-signal-color) |
 ## String
 |  |
 | ------- |
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Yash-del-beep/leet/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2262-total-appeal-of-a-string](https://github.com/Yash-del-beep/leet/tree/master/2262-total-appeal-of-a-string) |
 | [2999-count-the-number-of-powerful-integers](https://github.com/Yash-del-beep/leet/tree/master/2999-count-the-number-of-powerful-integers) |
+| [3894-traffic-signal-color](https://github.com/Yash-del-beep/leet/tree/master/3894-traffic-signal-color) |
 ## Array
 |  |
 | ------- |
@@ -130,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/Yash-del-beep/leet/tree/master/0054-spiral-matrix) |
 | [2462-total-cost-to-hire-k-workers](https://github.com/Yash-del-beep/leet/tree/master/2462-total-cost-to-hire-k-workers) |
 | [3360-stone-removal-game](https://github.com/Yash-del-beep/leet/tree/master/3360-stone-removal-game) |
+| [3894-traffic-signal-color](https://github.com/Yash-del-beep/leet/tree/master/3894-traffic-signal-color) |
 ## Two Pointers
 |  |
 | ------- |
