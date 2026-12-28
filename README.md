@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/Yash-del-beep/leet/tree/master/0013-roman-to-integer) |
 | [0347-top-k-frequent-elements](https://github.com/Yash-del-beep/leet/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/Yash-del-beep/leet/tree/master/0451-sort-characters-by-frequency) |
+| [0621-task-scheduler](https://github.com/Yash-del-beep/leet/tree/master/0621-task-scheduler) |
 | [0767-reorganize-string](https://github.com/Yash-del-beep/leet/tree/master/0767-reorganize-string) |
 | [2262-total-appeal-of-a-string](https://github.com/Yash-del-beep/leet/tree/master/2262-total-appeal-of-a-string) |
 ## Math
@@ -70,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0174-dungeon-game](https://github.com/Yash-del-beep/leet/tree/master/0174-dungeon-game) |
 | [0238-product-of-array-except-self](https://github.com/Yash-del-beep/leet/tree/master/0238-product-of-array-except-self) |
 | [0347-top-k-frequent-elements](https://github.com/Yash-del-beep/leet/tree/master/0347-top-k-frequent-elements) |
+| [0621-task-scheduler](https://github.com/Yash-del-beep/leet/tree/master/0621-task-scheduler) |
 | [1029-two-city-scheduling](https://github.com/Yash-del-beep/leet/tree/master/1029-two-city-scheduling) |
 | [1046-last-stone-weight](https://github.com/Yash-del-beep/leet/tree/master/1046-last-stone-weight) |
 | [1755-closest-subsequence-sum](https://github.com/Yash-del-beep/leet/tree/master/1755-closest-subsequence-sum) |
@@ -145,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/Yash-del-beep/leet/tree/master/0088-merge-sorted-array) |
 | [0347-top-k-frequent-elements](https://github.com/Yash-del-beep/leet/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/Yash-del-beep/leet/tree/master/0451-sort-characters-by-frequency) |
+| [0621-task-scheduler](https://github.com/Yash-del-beep/leet/tree/master/0621-task-scheduler) |
 | [0767-reorganize-string](https://github.com/Yash-del-beep/leet/tree/master/0767-reorganize-string) |
 | [1029-two-city-scheduling](https://github.com/Yash-del-beep/leet/tree/master/1029-two-city-scheduling) |
 | [1755-closest-subsequence-sum](https://github.com/Yash-del-beep/leet/tree/master/1755-closest-subsequence-sum) |
@@ -179,6 +182,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0621-task-scheduler](https://github.com/Yash-del-beep/leet/tree/master/0621-task-scheduler) |
 | [0767-reorganize-string](https://github.com/Yash-del-beep/leet/tree/master/0767-reorganize-string) |
 | [1029-two-city-scheduling](https://github.com/Yash-del-beep/leet/tree/master/1029-two-city-scheduling) |
 | [1962-remove-stones-to-minimize-the-total](https://github.com/Yash-del-beep/leet/tree/master/1962-remove-stones-to-minimize-the-total) |
@@ -209,6 +213,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/Yash-del-beep/leet/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/Yash-del-beep/leet/tree/master/0451-sort-characters-by-frequency) |
+| [0621-task-scheduler](https://github.com/Yash-del-beep/leet/tree/master/0621-task-scheduler) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/Yash-del-beep/leet/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0767-reorganize-string](https://github.com/Yash-del-beep/leet/tree/master/0767-reorganize-string) |
 | [1046-last-stone-weight](https://github.com/Yash-del-beep/leet/tree/master/1046-last-stone-weight) |
@@ -226,6 +231,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/Yash-del-beep/leet/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/Yash-del-beep/leet/tree/master/0451-sort-characters-by-frequency) |
+| [0621-task-scheduler](https://github.com/Yash-del-beep/leet/tree/master/0621-task-scheduler) |
 | [0767-reorganize-string](https://github.com/Yash-del-beep/leet/tree/master/0767-reorganize-string) |
 ## Design
 |  |
