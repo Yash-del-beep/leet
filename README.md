@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0451-sort-characters-by-frequency](https://github.com/Yash-del-beep/leet/tree/master/0451-sort-characters-by-frequency) |
 | [0621-task-scheduler](https://github.com/Yash-del-beep/leet/tree/master/0621-task-scheduler) |
 | [0767-reorganize-string](https://github.com/Yash-del-beep/leet/tree/master/0767-reorganize-string) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Yash-del-beep/leet/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2262-total-appeal-of-a-string](https://github.com/Yash-del-beep/leet/tree/master/2262-total-appeal-of-a-string) |
 ## Math
 |  |
@@ -55,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0451-sort-characters-by-frequency](https://github.com/Yash-del-beep/leet/tree/master/0451-sort-characters-by-frequency) |
 | [0514-freedom-trail](https://github.com/Yash-del-beep/leet/tree/master/0514-freedom-trail) |
 | [0767-reorganize-string](https://github.com/Yash-del-beep/leet/tree/master/0767-reorganize-string) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Yash-del-beep/leet/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Yash-del-beep/leet/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Yash-del-beep/leet/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2262-total-appeal-of-a-string](https://github.com/Yash-del-beep/leet/tree/master/2262-total-appeal-of-a-string) |
@@ -77,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1755-closest-subsequence-sum](https://github.com/Yash-del-beep/leet/tree/master/1755-closest-subsequence-sum) |
 | [1834-single-threaded-cpu](https://github.com/Yash-del-beep/leet/tree/master/1834-single-threaded-cpu) |
 | [1962-remove-stones-to-minimize-the-total](https://github.com/Yash-del-beep/leet/tree/master/1962-remove-stones-to-minimize-the-total) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Yash-del-beep/leet/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Yash-del-beep/leet/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2462-total-cost-to-hire-k-workers](https://github.com/Yash-del-beep/leet/tree/master/2462-total-cost-to-hire-k-workers) |
 | [2542-maximum-subsequence-score](https://github.com/Yash-del-beep/leet/tree/master/2542-maximum-subsequence-score) |
@@ -233,6 +236,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0451-sort-characters-by-frequency](https://github.com/Yash-del-beep/leet/tree/master/0451-sort-characters-by-frequency) |
 | [0621-task-scheduler](https://github.com/Yash-del-beep/leet/tree/master/0621-task-scheduler) |
 | [0767-reorganize-string](https://github.com/Yash-del-beep/leet/tree/master/0767-reorganize-string) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Yash-del-beep/leet/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Design
 |  |
 | ------- |
